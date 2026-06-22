@@ -1,0 +1,18 @@
+
+Include:
+ Alert (try not fill up in the textbox in send message in contact us)
+ button (click any button)
+ Carousel (moving pictures)
+ collapse (go to FAQ)
+ Dropdown (inspect)
+ Modal (view size chart)
+ Offcanvas (same in dropdown)
+ Popover (view detail)
+ Scrollspy (click the navbar)
+ Tab (reviews)
+ Toast (send message)
+ Tooltip (hover the carousel)
+ loading screen (refresh)
+
+
+
